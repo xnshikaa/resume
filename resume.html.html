@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anshika Gupta — Resume</title>
+  <style>
+    :root{
+      --bg:#0b0c10;
+      --panel:#111317;
+      --text:#e8eef2;
+      --muted:#a9b2bc;
+      --accent:#6ee7b7;
+      --chip:#1a1d23;
+      --rule:#20242b;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,system-ui,"Helvetica Neue",Arial,"Noto Sans",sans-serif}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .page{max-width:980px;margin:40px auto;padding:28px;display:grid;gap:24px;background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0));border:1px solid var(--rule);border-radius:22px;box-shadow:0 10px 30px rgba(0,0,0,0.35)}
+    header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px}
+    .name{font-size:clamp(28px,4.5vw,44px);font-weight:800;letter-spacing:.4px}
+    .sub{color:var(--muted);font-size:14px}
+    .contact{display:flex;flex-wrap:wrap;gap:10px 16px}
+    .contact a,.contact span{display:inline-flex;gap:8px;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip);border:1px solid var(--rule);font-size:14px;color:var(--text)}
+    .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px}
+    @media (max-width:820px){.grid{grid-template-columns:1fr} .page{margin:20px auto;padding:18px} header{gap:8px}}
+    section{background:var(--panel);border:1px solid var(--rule);border-radius:18px;padding:18px}
+    h2{margin:0 0 12px 0;font-size:18px;letter-spacing:.3px}
+    .rule{height:1px;background:var(--rule);margin:10px 0 14px}
+    .lead{color:var(--muted)}
+    .item{display:grid;gap:4px;margin:12px 0 14px}
+    .item .top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+    .title{font-weight:700}
+    .place{color:var(--muted)}
+    .pill{display:inline-block;padding:4px 8px;border-radius:999px;background:var(--chip);border:1px solid var(--rule);font-size:12px;color:var(--text);margin:4px 6px 0 0}
+    .list{display:flex;flex-wrap:wrap;gap:8px}
+    ul{padding-left:18px;margin:8px 0}
+    li{margin:6px 0}
+    .chips{display:flex;flex-wrap:wrap;gap:8px}
+    footer{color:var(--muted);font-size:12px;text-align:center;margin-top:6px}
+    /* Print styles */
+    @media print{
+      body{background:#fff;color:#111}
+      .page{box-shadow:none;border:none}
+      section{background:#fff;border-color:#ddd}
+      a{color:#0645ad;text-decoration:underline}
+      .contact a{background:#f3f3f3;border-color:#e5e5e5;color:#111}
+    }
+  </style>
+</head>
+<body>
+  <main class="page" role="main">
+    <header>
+      <div>
+        <div class="name">Anshika Gupta</div>
+        <div class="sub">B.Tech (CS, AI &amp; ML) Student • Research &amp; Innovation</div>
+      </div>
+      <div class="contact" aria-label="Contact">
+        <span title="Location">📍 Mumbai, Maharashtra, India</span>
+        <a href="tel:+918878910928" title="Call">📞 +91 88789 10928</a>
+        <a href="mailto:anshika.ak19@gmail.com" title="Email">✉️ anshika.ak19@gmail.com</a>
+        <a href="https://linkedin.com/in/anshika-guptakg" title="LinkedIn">🔗 linkedin.com/in/anshika-guptakg</a>
+      </div>
+    </header>
+
+    <div class="grid">
+      <!-- Left column -->
+      <section aria-labelledby="profile">
+        <h2 id="profile">Profile</h2>
+        <div class="rule"></div>
+        <p class="lead">
+          As a dedicated and innovative Computer Science student, I’m passionate about research, technology, and entrepreneurship.
+          I co-authored a paper at ICICC‑2025 (top 20%) and founded Happistringz, where I manage social media marketing and customer engagement.
+          I’m committed to continuous learning and contributing to cutting‑edge technological advancements.
+        </p>
+      </section>
+
+      <!-- Right column -->
+      <section aria-labelledby="skills">
+        <h2 id="skills">Skills</h2>
+        <div class="rule"></div>
+        <div class="chips">
+          <span class="pill">Research &amp; Analytical Thinking</span>
+          <span class="pill">Social Media Marketing</span>
+          <span class="pill">Networking &amp; Collaboration</span>
+          <span class="pill">Writing &amp; Presentations</span>
+          <span class="pill">Resilience &amp; Adaptability</span>
+          <span class="pill">Attention to Detail</span>
+          <span class="pill">Teamwork &amp; Leadership</span>
+        </div>
+      </section>
+
+      <section aria-labelledby="experience">
+        <h2 id="experience">Experience</h2>
+        <div class="rule"></div>
+
+        <article class="item">
+          <div class="top">
+            <div class="title">Research Co‑Author — ICICC‑2025</div>
+            <div class="place">Mumbai • 2025</div>
+          </div>
+          <ul>
+            <li>Published and presented “Smart Gloves for Mute Individuals: A Technological Solution for Sign Language Translation and Communication.”</li>
+            <li>Accepted in Springer LNNS; indexed in zbMATH, Scopus, and Web of Science.</li>
+            <li>Ranked among the top 20% of submissions; mentored by Dr. Suman Madan.</li>
+            <li>Represented ATLAS SkillTech University at an international conference.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section aria-labelledby="education">
+        <h2 id="education">Education</h2>
+        <div class="rule"></div>
+
+        <article class="item">
+          <div class="top">
+            <div class="title">ATLAS SkillTech University</div>
+            <div class="place">Mumbai • B.Tech (CS, AI &amp; ML)</div>
+          </div>
+          <div class="sub">Expected Graduation: Jul 2028 • Current SGPA: 9.1</div>
+        </article>
+
+        <article class="item">
+          <div class="top">
+            <div class="title">Lakshya Institute</div>
+            <div class="place">Mumbai</div>
+          </div>
+          <div class="sub">Jan 2023 – Mar 2024</div>
+        </article>
+
+        <article class="item">
+          <div class="top">
+            <div class="title">S K Somaiya Vidyavihar College of Arts, Science &amp; Commerce</div>
+          <div class="place">Mumbai</div>
+          </div>
+          <div class="sub">Jan 2022 – Mar 2023</div>
+        </article>
+
+        <article class="item">
+          <div class="top">
+            <div class="title">GS Shetty International School</div>
+            <div class="place">—</div>
+          </div>
+          <div class="sub">Jan 2014 – Mar 2022</div>
+        </article>
+      </section>
+
+      <section aria-labelledby="certs">
+        <h2 id="certs">Licenses &amp; Certifications</h2>
+        <div class="rule"></div>
+        <ul>
+          <li>Instagram Success Workshop — Digital Scholar</li>
+          <li>International Conference on Innovative Computing and Communication (ICICC‑2025)</li>
+          <li>National Level Virtual Innovate Hackathon 4.0</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="langs">
+        <h2 id="langs">Languages</h2>
+        <div class="rule"></div>
+        <div class="list">
+          <span class="pill">Hindi — Native</span>
+          <span class="pill">English — Upper‑Intermediate (B2)</span>
+        </div>
+      </section>
+
+      <section aria-labelledby="hobbies">
+        <h2 id="hobbies">Hobbies</h2>
+        <div class="rule"></div>
+        <div class="list">
+          <span class="pill">Crochet &amp; Knitting</span>
+          <span class="pill">Yoga</span>
+          <span class="pill">Treks &amp; Hikes</span>
+          <span class="pill">Reading</span>
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      © <span id="year"></span> Anshika Gupta • Open to internships &amp; front‑end roles
+    </footer>
+  </main>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
